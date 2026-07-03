@@ -37,17 +37,9 @@ This project demonstrates the structure and layout of an online grocery shopping
 * Clear Call-to-Action Buttons
 * Consistent Layout Structure
 
-## Project Screenshot
-
-![Project Screenshot](screenshot.png)
-
-## GitHub Repository Link
-
-(Add Your Repository Link Here)
-
 ## Author
 
-Your Name
+Aarthi
 
 UI/UX Design Intern
 
